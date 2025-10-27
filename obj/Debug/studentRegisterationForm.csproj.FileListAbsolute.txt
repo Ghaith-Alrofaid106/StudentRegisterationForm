@@ -1,0 +1,9 @@
+C:\Users\MY COMPUTER\source\repos\studentRegisterationForm\bin\Debug\studentRegisterationForm.exe.config
+C:\Users\MY COMPUTER\source\repos\studentRegisterationForm\bin\Debug\studentRegisterationForm.exe
+C:\Users\MY COMPUTER\source\repos\studentRegisterationForm\bin\Debug\studentRegisterationForm.pdb
+C:\Users\MY COMPUTER\source\repos\studentRegisterationForm\obj\Debug\studentRegisterationForm.csprojAssemblyReference.cache
+C:\Users\MY COMPUTER\source\repos\studentRegisterationForm\obj\Debug\studentRegisterationForm.frmRegisteration.resources
+C:\Users\MY COMPUTER\source\repos\studentRegisterationForm\obj\Debug\studentRegisterationForm.Properties.Resources.resources
+C:\Users\MY COMPUTER\source\repos\studentRegisterationForm\obj\Debug\studentRegisterationForm.csproj.GenerateResource.cache
+C:\Users\MY COMPUTER\source\repos\studentRegisterationForm\obj\Debug\studentRegisterationForm.exe
+C:\Users\MY COMPUTER\source\repos\studentRegisterationForm\obj\Debug\studentRegisterationForm.pdb
